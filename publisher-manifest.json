@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "fb2d8d0a4c5403e4ed1feeb2",
+  "owner": "ndafgcqa",
+  "repo": "page-92036044fdd8cb84ec8c0448",
+  "title": "HySS",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "92036044fdd8cb84ec8c0448",
+      "a": "HySS",
+      "b": "机场官网线路发布页",
+      "entity": "HySS",
+      "brand": "HySS",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "9743a4d7cf4f8963ba9e5ba7bc403dd49155b5483dbf8282c301c5f05610d644",
+      "content": {
+        "primary_entity": "HySS",
+        "keyword1": "HySS",
+        "keyword2": "机场官网线路发布页",
+        "content": {
+          "AI_CLIENTS_INTRO": "根据设备系统选择对应客户端，订阅导入方式各有不同。",
+          "AI_CLIENTS_TITLE": "按设备选择客户端",
+          "AI_CLOSING_TEXT": "根据设备数量与流量需求选定套餐，即可开始配置订阅。",
+          "AI_CLOSING_TITLE": "选好套餐开始使用",
+          "AI_DESCRIPTION": "，提供基础版、旗舰版与团队版三档套餐，分别对应每月 100GB、300GB 与 1000GB 流量，在线设备数从 3 台到 20 台。旗舰版与团队版使用 IPLC 专线与 VIP 高带宽节点，适合多设备与高流量场景，年付价格分别为 ¥150、¥350 与 ¥850。",
+          "AI_FAQ_ANSWER_1": "基础版每月 100GB，支持 3 台设备；旗舰版每月 300GB，支持 5 台设备；团队版每月 1000GB，支持 20 台设备。可根据日常用量和设备数量选择。",
+          "AI_FAQ_ANSWER_2": "旗舰版支持 IPLC 专线优化，适合游戏与实时传输；团队版提供 VIP 高带宽节点和企业定制路由，适合团队协作场景。",
+          "AI_FAQ_ANSWER_3": "基础版适合个人单设备或双设备使用；旗舰版支持 5 台设备在线，适合手机、平板与电脑同时连接；团队版最多支持 20 台设备。",
+          "AI_FAQ_ANSWER_4": "年付方式下，基础版为 ¥150/年，旗舰版为 ¥350/年，团队版为 ¥850/年，相比月付更为节省。",
+          "AI_FAQ_ANSWER_5": "在对应客户端中新建订阅，粘贴购买后获得的订阅地址，更新节点配置后即可使用。不同系统的导入步骤请参照客户端文档。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "HySS 三档套餐的流量和在线设备数量分别是多少？",
+          "AI_FAQ_QUESTION_2": "旗舰版和团队版在节点线路上有什么不同？",
+          "AI_FAQ_QUESTION_3": "不同设备数量应该选择哪个套餐？",
+          "AI_FAQ_QUESTION_4": "年付价格比月付便宜多少？",
+          "AI_FAQ_QUESTION_5": "订阅导入客户端的基本步骤是什么？",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FEATURES_INTRO": "从流量额度、设备数量与线路类型三个角度对比套餐，快速找到合适选项。",
+          "AI_FEATURES_TITLE": "套餐选择参考",
+          "AI_FEATURE_TEXT_1": "基础版每月 100GB，适合轻度浏览与影音；旗舰版每月 300GB，满足日常多设备需求；团队版每月 1000GB，适合高流量团队。",
+          "AI_FEATURE_TEXT_2": "基础版支持 3 台设备，旗舰版 5 台，团队版 20 台。按常用设备总数选择，避免超出在线设备限制。",
+          "AI_FEATURE_TEXT_3": "旗舰版配备 IPLC 专线并支持全节点流媒体；团队版提供 VIP 高带宽节点与定制路由，适合对延迟和带宽有要求的场景。",
+          "AI_FEATURE_TITLE_1": "流量额度分级",
+          "AI_FEATURE_TITLE_2": "设备数量匹配",
+          "AI_FEATURE_TITLE_3": "线路与解锁能力",
+          "AI_GUIDE_INTRO": "三步完成从选套餐到配置订阅的流程。",
+          "AI_GUIDE_TITLE": "使用步骤",
+          "AI_HERO_INTRO": "HySS 提供基础版、旗舰版与团队版三档套餐，覆盖 100GB 到 1000GB 月流量与多设备在线需求，适合不同规模的使用场景。",
+          "AI_HERO_SUBTITLE": "选对套餐，连接更省心",
+          "AI_HIGHLIGHT_1": "三档套餐适配不同设备量",
+          "AI_HIGHLIGHT_2": "旗舰版搭载 IPLC 专线加速",
+          "AI_HIGHLIGHT_3": "团队版支持 20 台设备在线",
+          "AI_PLANS_INTRO": "基础版 ¥15/月，旗舰版 ¥35/月，团队版 ¥85/月；年付分别为 ¥150、¥350 与 ¥850。按流量和设备数选择合适档位。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据常用设备数量和每月流量需求，在基础版、旗舰版与团队版中选择合适档位。",
+          "AI_STEP_TEXT_2": "确认设备系统，查看对应客户端对订阅导入方式的要求，并核对同时在线设备数是否满足。",
+          "AI_STEP_TEXT_3": "在客户端中新建订阅并粘贴订阅地址，按客户端文档更新节点后开始使用。",
+          "AI_STEP_TITLE_1": "选择套餐",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "HySS 套餐与订阅配置"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "mu1qse.cn",
+    "host": "mu1qse.cn"
+  },
+  "file_hashes": {
+    "index.html": "701e897f8fddc7860998c5f1ece021ffa7b4e81bd04e9f74877ee9ba91a281bb",
+    "sitemap.xml": "a68113bd62835092d37d8fa2469f5efac72ee4a9a8e6253e01f5531857e23717",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "998483e13c3172d40a8addf5e769b9cee71c3dda85202015b171e73a7a829ce1",
+    "robots.txt": "aab93e232969a335060a205ba464f8fdf3ea0ac8f3716e0915055788372928d8",
+    "4b6ec52b517071a2877da7bce8d7a004.txt": "2e6912e99972fbfecaf5b1a68b582060ec9dfa417c62083a1d3e4a407fa79b59"
+  },
+  "revision": "cec8d6668891ff25ecdc01e5be57c407f04c574db43c935ddbfafedd0b453736"
+}
